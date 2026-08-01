@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flow-audit — dry-run your audience rules before you flip them on</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="app-header">
+    <div class="title-block">
+      <h1>flow-audit</h1>
+      <p>Dry-run marketing automation audience rules against real contact data &mdash; see exactly who matches, before it's live.</p>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-primary" id="load-sample-btn">&#9889; Load sample data</button>
+    </div>
+  </header>
+
+  <div class="banner info">
+    <span class="icon">&#8505;&#65039;</span>
+    <div>
+      <strong>This is a point-in-time snapshot simulator, not a live connection.</strong>
+      flow-audit evaluates the rules below against the contacts you imported <em>right now</em>. It does not connect to HubSpot,
+      Marketo, or Customer.io, and it does not simulate time-based trigger timing, delays, or workflow re-entry logic &mdash;
+      only which contacts in this snapshot would currently satisfy each rule's conditions. No data leaves this browser tab.
+    </div>
+  </div>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>1. Import contacts</h2>
+      <span class="sub">CSV with a header row &middot; up to 10,000 rows &middot; nothing is uploaded anywhere</span>
+    </div>
+    <div class="dropzone" id="dropzone">
+      Drag a CSV file here, or
+      <button type="button" class="btn btn-sm" id="pick-file-btn">choose a file</button>
+      <input type="file" id="file-input" class="file-input-hidden" accept=".csv,text/csv">
+    </div>
+    <div id="csv-summary"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>2. Build audience rules</h2>
+      <span class="sub">Up to 10 conditions and 3 nesting levels per rule &middot; AND/OR groups &middot; optional suppression list</span>
+    </div>
+    <div id="rules-container"></div>
+    <div class="rule-actions-row">
+      <button type="button" class="btn" id="add-rule-btn">+ Add rule</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>3. Audit results</h2>
+      <span class="sub">Matched count, a capped sample with the matching clause highlighted, and a labeled near-miss list</span>
+    </div>
+    <div id="results-container"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>4. Conflict matrix</h2>
+      <span class="sub">Pairwise contact overlap between every active rule &mdash; a proxy for double-enrollment risk</span>
+    </div>
+    <div id="conflict-container"></div>
+  </section>
+
+  <footer class="app-footer">
+    flow-audit &middot; runs entirely in this browser tab, nothing is saved between sessions &middot; MIT licensed &middot; see README.md for methodology &amp; limitations
+  </footer>
+</div>
+
+<script src="js/csv-utils.js"></script>
+<script src="js/rule-engine.js"></script>
+<script src="js/sample-data.js"></script>
+<script src="js/sample-rules.js"></script>
+<script src="js/state.js"></script>
+<script src="js/csv-panel.js"></script>
+<script src="js/rule-builder.js"></script>
+<script src="js/results-panel.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+contact_id,first_name,last_name,email,company,lifecycle_stage,plan,lead_score,signup_date,last_activity_date,country,acquisition_source,email_opt_in,notes
+C0001,Rosa,Clark,rosa.clark@example.com,Gringotts,mql,free,8,2025-11-20,2025-01-05,BR,partner,true,
+C0002,Jill,Garcia,jill.garcia@example.com,Weyland-Yutani,evangelist,enterprise,28,2022-08-22,2025-12-13,BR,partner,true,
+C0003,Noah,Patel,noah.patel@example.com,Cyberdyne,other,enterprise,58,2025-06-14,2026-08-02,JP,paid_search,true,
+C0004,Maria,Green,maria.green@example.com,Tyrell Corp,evangelist,pro,99,2024-03-25,2025-12-14,FR,partner,true,
+C0005,Vera,Green,vera.green@example.com,Gringotts,sql,enterprise,4,2023-06-25,2025-03-01,BR,webinar,true,
+C0006,Kofi,Wilson,kofi.wilson@example.com,Soylent Corp,opportunity,starter,67,2025-11-08,2025-01-07,US,event,true,
+C0007,Maria,Davis,maria.davis@example.com,Massive Dynamic,lead,free,90,2022-07-22,2026-09-11,GB,referral,true,
+C0008,Zoe,Lewis,zoe.lewis@example.com,Massive Dynamic,mql,pro,31,2024-09-02,2026-12-11,BR,organic,true,
+C0009,Jill,Perez,jill.perez@example.com,Cyberdyne,sql,free,32,2024-11-02,2025-10-04,AU,paid_search,false,
+C0010,Rosa,Clark,rosa.clark@example.com,Soylent Corp,mql,starter,64,2023-12-20,2025-01-17,GB,partner,false,
+C0011,Jill,Wilson,jill.wilson@example.com,Massive Dynamic,sql,pro,48,2022-12-14,2024-05-18,AU,direct,false,
+C0012,Bianca,Lopez,bianca.lopez@example.com,Prestige Worldwide,sql,starter,98,2022-09-20,2024-04-20,AU,partner,true,
+C0013,Ivy,Mitchell,ivy.mitchell@example.com,Soylent Corp,evangelist,free,73,2023-01-21,2024-07-11,AU,referral,true,
+C0014,Sam,Davis,sam.davis@example.com,Oscorp,customer,pro,94,2023-04-12,2026-06-07,US,event,true,
+C0015,Igor,Turner,igor.turner@example.com,Weyland-Yutani,customer,pro,50,2026-11-02,2024-04-24,BR,referral,true,
+C0016,Emil,Nelson,emil.nelson@example.com,Wonka Co,opportunity,free,31,2026-06-13,2024-10-25,MX,webinar,false,
+C0017,Will,Clark,WILL.CLARK@EXAMPLE.COM,Wonka Co,other,free,43,2022-03-14,2024-09-10,MX,direct,true,uppercase email
+C0018,Hassan,King,hassan.king@example.com,Soylent Corp,customer,pro,61,2024-08-14,2025-08-25,JP,organic,true,
+C0019,Yusuf,Hall,yusuf.hall@example.com,Gringotts,  opportunity  ,starter,93,2024-01-08,2024-02-01,GB,webinar,false,whitespace padded stage
+C0020,Jamal,Lewis,jamal.lewis@example.com,Weyland-Yutani,customer,free,0,2025-11-22,2026-01-18,IN,referral,true,
+C0021,Grace,Carter,grace.carter@example.com,Umbrella Inc,other,free,56,2025-11-06,2026-02-13,US,event,true,
+C0022,Sam,Carter,sam.carter@example.com,Weyland-Yutani,mql,pro,6,2024-08-15,2026-11-27,CA,partner,true,
+C0023,Chen,Clark,chen.clark@example.com,Umbrella Inc,sql,starter,27,2026-10-04,2025-06-13,US,webinar,false,
+C0024,Umar,Wright,umar.wright@example.com,Pied Piper,other,pro,8,2023-07-19,2026-09-26,BR,paid_search,true,
+C0025,Will,Adams,will.adams@example.com,Weyland-Yutani,evangelist,pro,47,2026-11-10,2025-07-05,CA,event,true,
+C0026,Olga,Walker,olga.walker@example.com,Tyrell Corp,lead,free,28,2026-12-17,2025-04-04,DE,paid_search,true,
+C0027,Kofi,Adams,kofi.adams@example.com,Umbrella Inc,customer,starter,12,2026-02-15,2026-12-21,GB,referral,true,
+C0028,David,Lopez,david.lopez@example.com,Soylent Corp,other,pro,74,2024-03-16,2026-06-23,IN,organic,true,
+C0029,Hassan,Turner,hassan.turner@example.com,Umbrella Inc,other,free,,2025-11-24,2025-05-14,IN,event,false,missing score
+C0030,Jill,Baker,jill.baker@example.com,Wayne Enterprises,other,enterprise,60,2025-03-18,2026-08-06,AU,partner,true,
+C0031,Jill,Lopez,jill.lopez@example.com,Vandelay Industries,evangelist,pro,86,2023-03-25,2026-02-23,JP,organic,true,do-not-contact candidate
+C0032,Liam,Kim,liam.kim@example.com,Vandelay Industries,opportunity,starter,1,2025-08-05,2024-12-14,DE,organic,true,
+C0033,Lena,Smith,lena.smith@example.com,Tyrell Corp,lead,starter,24,2025-12-15,2026-08-16,US,webinar,true,
+C0034,Maria,Roberts,MARIA.ROBERTS@EXAMPLE.COM,Initech,evangelist,pro,81,2023-10-27,2026-01-02,JP,partner,true,uppercase email
+C0035,Will,Clark,will.clark@example.com,Wayne Enterprises,other,enterprise,84,2024-07-21,2024-08-12,BR,organic,true,
+C0036,Jamal,Mitchell,jamal.mitchell@example.com,Initech,opportunity,starter,48,2022-04-03,2024-02-18,GB,organic,true,
+C0037,Alice,Smith,alice.smith@example.com,Soylent Corp,EVANGELIST,enterprise,36,2023-09-16,2025-06-19,BR,organic,true,case-variant stage
+C0038,David,Nguyen,david.nguyen@example.com,Wayne Enterprises,  mql  ,free,3,2022-01-15,2024-07-11,FR,paid_search,true,whitespace padded stage
+C0039,Carla,Lopez,carla.lopez@example.com,Wonka Co,mql,starter,9,2022-10-27,2024-03-18,AU,paid_search,true,
+C0040,Fatima,Baker,fatima.baker@example.com,Gringotts,lead,free,54,2023-05-12,2025-01-02,BR,webinar,true,
+C0041,Sam,Nguyen,sam.nguyen@gmial.com,Aperture Science,opportunity,starter,31,2022-04-25,2026-06-12,BR,direct,false,typo domain
+C0042,Yusuf,Garcia,yusuf.garcia@example.com,Dunder Mifflin,lead,starter,57,2026-09-18,2024-10-01,MX,direct,false,
+C0043,Kira,Clark,kira.clark@example.com,Acme Corp,opportunity,pro,65,2026-04-03,2024-12-18,AU,referral,false,
+C0044,Yusuf,Lopez,yusuf.lopez@example.com,Wayne Enterprises,opportunity,free,56,2025-11-21,2026-09-21,MX,direct,true,
+C0045,Carla,Nelson,carla.nelson@example.com,Cyberdyne,other,starter,41,2023-12-12,2026-08-02,GB,paid_search,false,
+C0046,Nadia,Clark,nadia.clark@example.com,Prestige Worldwide,lead,enterprise,5,2026-11-15,2026-07-17,AU,direct,true,
+C0047,Liam,Smith,liam.smith@example.com,Initech,costumer,starter,1,2025-11-12,2024-09-02,US,paid_search,true,typo stage (costumer vs customer)
+C0048,Carla,Johnson,carla.johnson@example.com,Globex,mql,pro,82,2025-02-11,2024-09-02,US,partner,true,
+C0049,Noah,Johnson,noah.johnson@example.com,Cyberdyne,lead,starter,21,2023-01-18,2024-12-27,DE,paid_search,true,
+C0050,Quinn,Nelson,quinn.nelson@example.com,Vandelay Industries,lead,starter,33,2023-06-18,2026-01-14,DE,paid_search,true,
+C0051,Alice,Wright,ALICE.WRIGHT@EXAMPLE.COM,Tyrell Corp,opportunity,free,40,2024-03-22,2025-10-05,MX,referral,true,uppercase email
+C0052,Bob,Turner,bob.turner@example.com,Hooli,customer,starter,40,2024-03-11,2024-12-03,GB,webinar,true,
+C0053,Ivy,Smith,,Massive Dynamic,sql,enterprise,50,2025-01-15,2026-07-19,FR,organic,true,missing email
+C0054,Maria,Walker,maria.walker@example.com,Gringotts,sql,starter,91,2025-01-26,2025-01-09,US,partner,true,
+C0055,Hana,Phillips,hana.phillips@example.com,Weyland-Yutani,evangelist,starter,58,2022-09-13,2025-08-21,MX,direct,false,
+C0056,Elena,Roberts,elena.roberts@example.com,Pied Piper,evangelist,enterprise,0,2026-02-14,2026-08-02,BR,webinar,false,
+C0057,Hassan,Smith,hassan.smith@example.com,Pied Piper,  evangelist  ,starter,84,2022-07-09,2026-10-01,MX,organic,true,whitespace padded stage
+C0058,Olga,Roberts,olga.roberts@example.com,Tyrell Corp,evangelist,starter,,2024-08-17,2026-12-23,BR,partner,true,missing score
+C0059,Jamal,Clark,jamal.clark@example.com,Dunder Mifflin,other,pro,68,2026-03-05,2025-03-26,US,direct,true,
+C0060,Noah,Brown,noah.brown@example.com,Pied Piper,sql,starter,69,2022-02-05,2024-01-02,MX,event,false,
+C0061,Gabe,Turner,gabe.turner@example.com,Acme Corp,sql,free,N/A,2023-08-03,2026-07-16,DE,event,true,non-numeric score
+C0062,Frank,Adams,frank.adams@example.com,Initech,customer,enterprise,41,2025-12-27,2024-03-19,IN,direct,true,do-not-contact candidate
+C0063,Chen,Smith,chen.smith@example.com,Oscorp,other,pro,95,2026-09-25,2025-08-19,BR,organic,true,
+C0064,Igor,Kim,igor.kim@example.com,Pied Piper,customer,pro,54,2023-02-04,2026-09-28,AU,event,true,
+C0065,Xena,Nelson,xena.nelson@example.com,Acme Corp,sql,starter,4,2026-10-10,2024-03-16,GB,webinar,true,
+C0066,Jamal,Smith,jamal.smith@example.com,Tyrell Corp,mql,free,11,2024-05-08,2025-10-08,GB,organic,true,
+C0067,Olga,Roberts,olga.roberts@example.com,Acme Corp,customer,enterprise,15,2023-01-08,2025-01-13,JP,partner,true,
+C0068,Zoe,Patel,ZOE.PATEL@EXAMPLE.COM,Tyrell Corp,lead,pro,2,2024-07-18,2025-08-22,JP,paid_search,true,uppercase email
+C0069,Grace,Phillips,grace.phillips@example.com,Aperture Science,other,pro,9,2023-07-09,2026-10-13,BR,event,true,
+C0070,Emil,Green,emil.green@example.com,Wonka Co,other,pro,59,2023-07-17,2025-10-20,US,webinar,true,
+C0071,Ivy,Brown,ivy.brown@example.com,Globex,sql,free,91,2026-12-24,2026-11-05,JP,paid_search,true,"<script>alert(""xss"")</script>"
+C0072,Nadia,Nelson,nadia.nelson@example.com,Cyberdyne,other,enterprise,35,2023-09-17,2025-04-20,AU,direct,true,
+C0073,Ivy,Turner,ivy.turner@example.com,<img src=x onerror=alert(1)>Aperture Science,other,starter,86,2023-06-13,2024-05-18,BR,direct,true,
+C0074,Jamal,Johnson,jamal.johnson@example.com,Prestige Worldwide,EVANGELIST,enterprise,26,2026-01-14,2025-04-17,MX,referral,false,case-variant stage
+C0075,Alice,King,alice.king@example.com,Weyland-Yutani,evangelist,pro,81,2026-09-04,2024-05-22,JP,organic,true,
+C0076,Dana,Carter,dana.carter@example.com,Umbrella Inc,  other  ,free,35,2022-01-16,2025-12-17,CA,partner,true,whitespace padded stage
+C0077,Maria,Brown,maria.brown@example.com,Wonka Co,evangelist,free,67,2023-08-19,2024-03-11,US,paid_search,true,
+C0078,Amir,Davis,amir.davis@example.com,Initech,mql,enterprise,28,2025-10-05,2024-03-07,BR,event,true,
+C0079,Marco,Young,marco.young@example.com,Massive Dynamic,other,starter,7,2023-11-18,2026-12-22,JP,partner,true,
+C0080,Liam,Walker,liam.walker@example.com,Dunder Mifflin,customer,free,20,2025-06-28,2024-08-22,DE,organic,false,
+C0081,Nadia,Hill,nadia.hill@example.com,Globex,mql,free,5,2024-01-12,2026-06-08,DE,webinar,true,
+C0082,Amir,Lopez,amir.lopez@gmial.com,Oscorp,sql,starter,75,2025-08-21,2024-08-14,MX,paid_search,false,typo domain
+C0083,Quinn,Nguyen,quinn.nguyen@example.com,Soylent Corp,mql,starter,27,2023-09-12,2025-07-02,JP,event,true,
+C0084,Igor,Carter,igor.carter@example.com,Gringotts,lead,free,65,2024-10-03,2024-12-08,MX,event,true,
+C0085,Grace,Lee,GRACE.LEE@EXAMPLE.COM,Oscorp,mql,starter,91,2025-03-15,2025-08-04,US,organic,true,uppercase email
+C0086,Liam,King,liam.king@example.com,Acme Corp,customer,free,82,2026-04-19,2026-03-28,FR,partner,true,
+C0087,Maria,Green,maria.green@example.com,Soylent Corp,customer,enterprise,,2023-10-19,2026-12-15,DE,partner,true,missing score
+C0088,Will,Hall,will.hall@example.com,Prestige Worldwide,evangelist,pro,85,2022-05-27,2024-01-04,CA,organic,false,
+C0089,Dana,Kim,dana.kim@example.com,,other,pro,54,2026-08-11,2025-11-27,GB,webinar,true,missing company
+C0090,Vera,Allen,vera.allen@example.com,Tyrell Corp,sql,pro,100,2022-04-27,2026-03-10,MX,direct,true,
+C0091,Will,Davis,will.davis@example.com,Weyland-Yutani,customer,free,90,2023-10-15,2024-04-18,US,organic,true,
+C0092,David,Johnson,david.johnson@example.com,Tyrell Corp,lead,enterprise,82,2022-11-28,2025-01-09,MX,organic,true,
+C0093,Priya,Allen,priya.allen@example.com,Vandelay Industries,evangelist,free,15,2026-05-26,2025-02-27,MX,referral,true,do-not-contact candidate
+C0094,Rosa,Hall,rosa.hall@example.com,Initech,costumer,pro,86,2026-03-02,2024-11-01,JP,partner,true,typo stage (costumer vs customer)
+C0095,Alice,Hall,alice.hall@example.com,Gringotts,  lead  ,free,9,2024-05-12,2026-10-27,IN,partner,true,whitespace padded stage
+C0096,Maria,Lee,maria.lee@example.com,Weyland-Yutani,opportunity,free,76,2022-01-19,2025-12-09,US,direct,true,
+C0097,Xena,Roberts,xena.roberts@example.com,Vandelay Industries,lead,starter,0,2023-10-07,2025-03-21,JP,event,true,
+C0098,Liam,Kim,liam.kim@example.com,Umbrella Inc,other,starter,56,2024-04-26,2024-07-13,DE,organic,false,
+C0099,Carla,Garcia,carla.garcia@example.com,Gringotts,opportunity,pro,24,2026-05-02,2025-08-21,MX,partner,true,
+C0100,Noah,Wilson,noah.wilson@example.com,Gringotts,customer,enterprise,5,2024-09-23,2025-08-23,JP,paid_search,true,
+C0101,David,Clark,david.clark@example.com,Wonka Co,customer,free,93,2026-02-05,2026-09-26,DE,webinar,false,
+C0102,Sam,Roberts,SAM.ROBERTS@EXAMPLE.COM,Acme Corp,customer,enterprise,89,2023-02-20,2024-10-22,AU,referral,true,uppercase email
+C0103,Will,Brown,will.brown@example.com,Acme Corp,other,enterprise,15,2023-12-06,2025-07-18,JP,webinar,true,
+C0104,Bob,Lewis,bob.lewis@example.com,Cyberdyne,other,enterprise,74,2022-03-18,2026-03-03,US,partner,true,
+C0105,Yusuf,Green,yusuf.green@example.com,Prestige Worldwide,evangelist,pro,11,2024-05-10,2024-03-05,CA,paid_search,true,
+C0106,Kofi,Kim,,Wayne Enterprises,customer,free,88,2025-09-23,2026-09-05,GB,paid_search,true,missing email
+C0107,Liam,Lewis,liam.lewis@example.com,Globex,sql,enterprise,55,2024-02-28,2026-07-07,JP,paid_search,false,
+C0108,Will,Green,will.green@example.com,Wonka Co,mql,pro,41,2024-10-25,2024-03-15,JP,referral,true,
+C0109,Bianca,Adams,bianca.adams@example.com,Weyland-Yutani,sql,starter,45,2022-09-19,2024-07-16,MX,webinar,true,
+C0110,Lena,Walker,lena.walker@example.com,Gringotts,customer,starter,62,2026-11-25,2024-07-26,FR,organic,true,
+C0111,Alice,Patel,alice.patel@example.com,Acme Corp,OPPORTUNITY,enterprise,59,2026-06-23,2026-05-10,US,event,true,case-variant stage
+C0112,Igor,King,igor.king@example.com,Prestige Worldwide,other,free,47,2022-06-07,2024-05-05,CA,event,false,
+C0113,Bianca,Patel,bianca.patel@example.com,Stark Industries,lead,enterprise,51,2022-01-14,2025-11-28,DE,referral,true,
+C0114,Hana,Lopez,hana.lopez@example.com,Acme Corp,  evangelist  ,pro,63,2025-09-01,2024-11-03,FR,partner,false,whitespace padded stage
+C0115,Kira,Lopez,kira.lopez@example.com,Weyland-Yutani,other,pro,8,2025-12-12,2024-05-27,MX,paid_search,true,
+C0116,Kofi,Hall,kofi.hall@example.com,Pied Piper,mql,free,,2023-03-25,2024-05-28,US,paid_search,false,missing score
+C0117,Emil,Adams,emil.adams@example.com,Umbrella Inc,sql,free,48,2025-05-04,2025-06-10,AU,event,true,
+C0118,Igor,Nelson,igor.nelson@example.com,Umbrella Inc,other,enterprise,37,2022-02-15,2024-08-06,JP,partner,true,
+C0119,Gabe,Nguyen,GABE.NGUYEN@EXAMPLE.COM,Weyland-Yutani,opportunity,pro,93,2022-12-27,2024-04-21,DE,event,true,uppercase email
+C0120,Alice,Green,alice.green@example.com,Soylent Corp,evangelist,free,80,2025-03-17,2026-06-08,IN,direct,true,
+C0121,Zoe,Johnson,zoe.johnson@example.com,Prestige Worldwide,sql,enterprise,4,2023-03-23,2024-10-03,GB,paid_search,false,
+C0122,Rosa,Johnson,rosa.johnson@example.com,Hooli,sql,starter,N/A,2023-08-02,2024-05-03,US,event,false,non-numeric score
+C0123,Chen,Green,chen.green@gmial.com,Wonka Co,customer,enterprise,73,2026-11-27,2026-10-25,BR,paid_search,true,typo domain
+C0124,Maria,Wilson,maria.wilson@example.com,Globex,opportunity,pro,21,2025-12-28,2026-06-12,US,organic,true,do-not-contact candidate
+C0125,Igor,Johnson,igor.johnson@example.com,Tyrell Corp,other,pro,17,2026-10-28,2024-12-16,JP,referral,false,
+C0126,Emil,Brown,emil.brown@example.com,Wonka Co,sql,free,76,2025-07-01,2025-05-06,AU,event,true,
+C0127,Alice,Baker,alice.baker@example.com,Wayne Enterprises,other,enterprise,83,2025-02-16,2026-08-22,JP,webinar,true,
+C0128,Lena,Perez,lena.perez@example.com,Soylent Corp,sql,enterprise,40,2022-02-04,2025-10-02,FR,partner,true,
+C0129,Quinn,Allen,quinn.allen@example.com,Pied Piper,mql,free,41,2022-06-06,2025-07-23,BR,direct,true,
+C0130,Rosa,Allen,rosa.allen@example.com,Wayne Enterprises,opportunity,free,78,2022-08-15,2024-07-19,GB,organic,true,
+C0131,Gabe,Johnson,gabe.johnson@example.com,Aperture Science,mql,pro,1,2023-08-04,2024-02-17,FR,direct,true,
+C0132,Yusuf,Davis,yusuf.davis@example.com,Initech,evangelist,pro,37,2024-09-15,2026-04-19,BR,webinar,true,
+C0133,Zoe,Walker,zoe.walker@example.com,Wonka Co,  opportunity  ,pro,97,2025-01-03,2024-11-19,MX,webinar,false,whitespace padded stage
+C0134,Xena,Johnson,xena.johnson@example.com,Stark Industries,mql,free,84,2023-11-17,2024-03-09,CA,event,false,
+C0135,Rosa,Wilson,rosa.wilson@example.com,Umbrella Inc,lead,enterprise,72,2024-03-25,2024-06-17,IN,webinar,false,
+C0136,Hana,Clark,HANA.CLARK@EXAMPLE.COM,Gringotts,sql,starter,12,2025-06-13,2024-07-12,GB,direct,true,uppercase email
+C0137,Jamal,Perez,jamal.perez@example.com,Initech,sql,enterprise,33,2025-07-20,2024-08-18,BR,webinar,true,
+C0138,Elena,Perez,elena.perez@example.com,Stark Industries,sql,starter,36,2024-10-09,2024-07-02,US,partner,true,
+C0139,Ivy,Kim,ivy.kim@example.com,Tyrell Corp,sql,starter,21,2023-06-16,2026-09-20,AU,direct,true,
+C0140,Igor,Garcia,igor.garcia@example.com,Hooli,other,starter,55,2023-01-15,2026-10-03,FR,referral,true,
+C0141,Alice,Nelson,alice.nelson@example.com,Globex,costumer,enterprise,70,2022-02-14,2024-09-13,JP,referral,true,typo stage (costumer vs customer)
+C0142,Amir,Nguyen,amir.nguyen@example.com,Soylent Corp,mql,pro,17,2025-01-06,2024-04-10,MX,webinar,true,"<script>alert(""xss"")</script>"
+C0143,Hassan,Mitchell,hassan.mitchell@example.com,Massive Dynamic,sql,free,10,2026-01-10,2024-10-20,DE,webinar,true,
+C0144,Lena,King,lena.king@example.com,Acme Corp,customer,free,51,2025-04-20,2024-10-26,CA,partner,true,
+C0145,Gabe,Kim,gabe.kim@example.com,Wonka Co,other,free,,2025-02-09,2026-04-09,CA,partner,false,missing score
+C0146,Bob,Hall,bob.hall@example.com,<img src=x onerror=alert(1)>Initech,evangelist,enterprise,64,2025-10-19,2024-10-18,AU,direct,true,
+C0147,Vera,Garcia,vera.garcia@example.com,Cyberdyne,other,free,5,2026-08-25,2026-11-05,AU,referral,true,
+C0148,Lena,Clark,lena.clark@example.com,Acme Corp,EVANGELIST,enterprise,48,2025-02-17,2025-08-22,US,referral,true,case-variant stage
+C0149,Alice,Carter,alice.carter@example.com,Oscorp,lead,starter,1,2024-11-01,2026-02-02,MX,event,true,
+C0150,Amir,Adams,amir.adams@example.com,Initech,lead,starter,85,2026-03-12,2026-11-19,CA,event,false,
+C0151,Amir,Garcia,amir.garcia@example.com,Initech,mql,enterprise,32,2022-06-08,2025-03-01,JP,event,true,
+C0152,Fatima,Roberts,fatima.roberts@example.com,Massive Dynamic,  other  ,enterprise,50,2025-12-01,2025-06-16,MX,webinar,true,whitespace padded stage
+C0153,Fatima,Hill,FATIMA.HILL@EXAMPLE.COM,Umbrella Inc,opportunity,free,40,2026-11-24,2026-07-08,FR,organic,true,uppercase email
+C0154,Will,Kim,will.kim@example.com,Hooli,customer,enterprise,54,2024-10-04,2024-04-10,FR,organic,true,
+C0155,Umar,Davis,umar.davis@example.com,Wayne Enterprises,opportunity,pro,49,2026-08-16,2026-01-25,BR,organic,false,do-not-contact candidate
+C0156,Kira,Turner,kira.turner@example.com,Massive Dynamic,customer,starter,36,2022-11-11,2024-04-02,US,event,false,
+C0157,Hassan,Kim,hassan.kim@example.com,Weyland-Yutani,opportunity,free,52,2023-09-01,2026-01-22,DE,paid_search,true,
+C0158,Lena,Johnson,lena.johnson@example.com,Initech,opportunity,starter,13,2024-08-17,2026-12-03,CA,paid_search,true,
+C0159,David,Adams,,Dunder Mifflin,customer,free,26,2026-12-19,2026-01-02,GB,referral,true,missing email
+C0160,Yusuf,Nelson,yusuf.nelson@example.com,Pied Piper,evangelist,starter,18,2022-06-11,2024-08-18,US,organic,false,
+C0161,Bob,Green,bob.green@example.com,Pied Piper,customer,enterprise,40,2023-02-10,2026-10-13,CA,event,false,
+C0162,Quinn,Davis,quinn.davis@example.com,Stark Industries,mql,pro,87,2026-04-01,2024-10-12,FR,referral,true,
+C0163,Jill,Roberts,jill.roberts@example.com,Aperture Science,sql,free,78,2025-11-07,2026-06-13,CA,organic,true,
+C0164,Bob,Patel,bob.patel@gmial.com,Weyland-Yutani,customer,enterprise,89,2023-06-06,2025-09-23,IN,partner,true,typo domain
+C0165,Tina,Garcia,tina.garcia@example.com,Aperture Science,opportunity,enterprise,42,2022-05-28,2024-11-19,GB,direct,true,
+C0166,Kofi,Phillips,kofi.phillips@example.com,Vandelay Industries,lead,free,84,2022-10-08,2024-05-01,US,referral,true,
+C0167,Liam,Clark,liam.clark@example.com,Gringotts,lead,enterprise,59,2022-08-19,2025-01-01,FR,webinar,true,
+C0168,David,Hill,david.hill@example.com,Gringotts,customer,free,40,2023-10-10,2025-01-15,AU,paid_search,true,
+C0169,David,Wilson,david.wilson@example.com,Pied Piper,lead,enterprise,27,2023-03-17,2026-07-12,GB,webinar,true,
+C0170,Kira,Adams,KIRA.ADAMS@EXAMPLE.COM,Dunder Mifflin,evangelist,free,85,2022-11-27,2026-01-04,DE,referral,true,uppercase email
+C0171,Nadia,Clark,nadia.clark@example.com,Oscorp,  mql  ,starter,24,2022-08-11,2026-02-22,GB,webinar,true,whitespace padded stage
+C0172,Kira,Patel,kira.patel@example.com,Prestige Worldwide,customer,starter,67,2022-12-21,2024-05-05,GB,organic,true,
+C0173,Bob,Perez,bob.perez@example.com,Soylent Corp,evangelist,enterprise,39,2022-06-11,2024-07-27,DE,event,true,
+C0174,Carla,Nguyen,carla.nguyen@example.com,Gringotts,lead,free,,2024-12-12,2026-08-24,AU,paid_search,false,missing score
+C0175,Olga,King,olga.king@example.com,Prestige Worldwide,sql,pro,17,2025-03-24,2026-01-01,AU,event,true,
+C0176,Amir,Roberts,amir.roberts@example.com,Acme Corp,evangelist,enterprise,47,2023-07-09,2025-06-21,FR,organic,true,
+C0177,Lena,Walker,lena.walker@example.com,Acme Corp,lead,free,46,2025-01-17,2024-05-07,MX,partner,false,
+C0178,Hana,Clark,hana.clark@example.com,,opportunity,starter,82,2024-07-05,2024-07-22,FR,event,true,missing company
+C0179,Frank,Hall,frank.hall@example.com,Globex,opportunity,starter,59,2026-10-18,2025-05-01,MX,event,true,
+C0180,Chen,Davis,chen.davis@example.com,Pied Piper,other,pro,12,2024-05-26,2026-01-19,JP,organic,false,
+C0181,Elena,Wright,elena.wright@example.com,Globex,sql,free,64,2026-02-21,2024-02-08,MX,organic,false,
+C0182,Fatima,Lewis,fatima.lewis@example.com,Initech,lead,enterprise,21,2024-03-13,2026-08-09,US,direct,false,
+C0183,Kofi,Davis,kofi.davis@example.com,Initech,opportunity,pro,N/A,2026-12-02,2024-01-17,JP,event,false,non-numeric score
+C0184,Xena,Johnson,xena.johnson@example.com,Pied Piper,customer,pro,74,2025-08-22,2025-03-02,FR,paid_search,true,
+C0185,Yusuf,Carter,yusuf.carter@example.com,Soylent Corp,SQL,starter,38,2026-07-14,2026-10-02,FR,webinar,true,case-variant stage
+C0186,Lena,Carter,lena.carter@example.com,Stark Industries,customer,pro,42,2023-07-11,2025-03-13,GB,paid_search,true,do-not-contact candidate
+C0187,Hana,Wright,HANA.WRIGHT@EXAMPLE.COM,Stark Industries,opportunity,pro,62,2022-09-15,2026-08-10,MX,referral,true,uppercase email
+C0188,Yusuf,Wilson,yusuf.wilson@example.com,Massive Dynamic,costumer,enterprise,63,2022-05-24,2026-03-12,GB,event,false,typo stage (costumer vs customer)
+C0189,Amir,Adams,amir.adams@example.com,Weyland-Yutani,sql,pro,12,2022-07-19,2024-01-09,US,event,true,
+C0190,Noah,Nguyen,noah.nguyen@example.com,Umbrella Inc,  mql  ,pro,13,2024-09-06,2025-12-07,GB,direct,true,whitespace padded stage
+C0191,Maria,Baker,maria.baker@example.com,Acme Corp,other,starter,59,2023-05-02,2024-11-02,FR,direct,true,
+C0192,Igor,Young,igor.young@example.com,Massive Dynamic,sql,free,56,2025-05-01,2026-03-10,GB,direct,true,
+C0193,Vera,King,vera.king@example.com,Pied Piper,opportunity,pro,85,2022-07-05,2025-11-08,BR,paid_search,true,
+C0194,Emil,Roberts,emil.roberts@example.com,Dunder Mifflin,mql,enterprise,98,2025-04-03,2025-05-12,MX,webinar,true,
+C0195,Carla,Young,carla.young@example.com,Oscorp,evangelist,starter,19,2024-04-06,2025-08-23,JP,event,true,
+C0196,Kofi,Garcia,kofi.garcia@example.com,Tyrell Corp,mql,starter,3,2026-07-25,2025-07-17,AU,direct,true,
+C0197,Dana,Lewis,dana.lewis@example.com,Umbrella Inc,evangelist,enterprise,81,2023-05-26,2025-11-21,IN,direct,false,
+C0198,Hassan,Hall,hassan.hall@example.com,Tyrell Corp,opportunity,free,71,2025-10-14,2024-07-22,GB,webinar,true,
+C0199,Umar,Perez,umar.perez@example.com,Cyberdyne,lead,pro,75,2022-10-09,2026-09-01,US,event,true,
+C0200,Frank,Lee,frank.lee@example.com,Tyrell Corp,sql,pro,13,2026-07-15,2025-06-08,GB,event,false,
+C0201,Carla,Patel,carla.patel@example.com,Aperture Science,opportunity,starter,40,2026-06-19,2026-01-26,MX,partner,true,
+C0202,Jill,Lewis,jill.lewis@example.com,Aperture Science,mql,free,38,2025-03-24,2026-09-07,IN,event,true,
+C0203,Ivy,Perez,ivy.perez@example.com,Gringotts,mql,pro,,2022-03-17,2026-11-26,JP,direct,true,missing score
+C0204,Fatima,Mitchell,FATIMA.MITCHELL@EXAMPLE.COM,Wonka Co,evangelist,enterprise,7,2025-01-17,2024-09-11,BR,referral,false,uppercase email
+C0205,Marco,Lee,marco.lee@gmial.com,Pied Piper,other,pro,71,2025-08-12,2024-12-27,DE,organic,true,typo domain
+C0206,Jill,Wright,jill.wright@example.com,Dunder Mifflin,mql,starter,65,2025-10-24,2024-07-23,AU,partner,false,
+C0207,Carla,Nguyen,carla.nguyen@example.com,Dunder Mifflin,lead,enterprise,97,2026-06-01,2025-08-06,FR,referral,true,
+C0208,Emil,Johnson,emil.johnson@example.com,Tyrell Corp,customer,pro,26,2025-07-25,2024-10-07,BR,organic,true,
+C0209,Grace,Adams,grace.adams@example.com,Soylent Corp,  opportunity  ,enterprise,90,2022-04-20,2025-08-11,MX,event,true,whitespace padded stage
+C0210,Maria,Baker,maria.baker@example.com,Tyrell Corp,evangelist,pro,30,2025-11-28,2026-09-16,BR,organic,false,
+C0211,Jamal,Lewis,jamal.lewis@example.com,Wonka Co,sql,enterprise,97,2023-12-22,2024-07-27,MX,organic,true,
+C0212,Alice,Clark,,Prestige Worldwide,lead,free,13,2025-05-18,2024-11-28,BR,event,true,missing email
+C0213,Kira,Young,kira.young@example.com,Pied Piper,evangelist,enterprise,87,2024-01-02,2024-09-08,IN,direct,false,"<script>alert(""xss"")</script>"
+C0214,Chen,Phillips,chen.phillips@example.com,Stark Industries,mql,enterprise,43,2023-12-26,2025-05-01,US,organic,true,
+C0215,Gabe,Smith,gabe.smith@example.com,Stark Industries,lead,enterprise,10,2025-06-24,2025-12-08,FR,direct,false,
+C0216,Zoe,Baker,zoe.baker@example.com,Wayne Enterprises,opportunity,pro,99,2025-03-13,2025-01-02,FR,referral,true,
+C0217,Rosa,Adams,rosa.adams@example.com,Wayne Enterprises,opportunity,pro,11,2023-01-04,2026-02-07,MX,direct,false,do-not-contact candidate
+C0218,Carla,Nguyen,carla.nguyen@example.com,Umbrella Inc,mql,enterprise,47,2025-09-25,2024-08-04,MX,paid_search,false,
+C0219,Hassan,Baker,hassan.baker@example.com,<img src=x onerror=alert(1)>Prestige Worldwide,sql,pro,32,2022-07-18,2026-03-22,FR,event,false,
+C0220,Hana,Davis,hana.davis@example.com,Wonka Co,evangelist,starter,34,2024-03-13,2026-07-28,AU,webinar,false,
+C0221,Maria,Roberts,MARIA.ROBERTS@EXAMPLE.COM,Tyrell Corp,opportunity,free,30,2022-10-19,2026-09-12,AU,referral,true,uppercase email
+C0222,Hana,Wilson,hana.wilson@example.com,Globex,OTHER,enterprise,97,2026-09-02,2025-08-17,IN,event,true,case-variant stage
+C0223,Bob,Clark,bob.clark@example.com,Initech,sql,pro,31,2025-11-18,2026-08-23,GB,event,true,
+C0224,Tina,Nguyen,tina.nguyen@example.com,Acme Corp,other,starter,84,2024-02-26,2026-09-13,BR,event,false,
+C0225,Emil,Lopez,emil.lopez@example.com,Wonka Co,opportunity,starter,33,2023-02-07,2024-08-17,AU,paid_search,false,
+C0226,Carla,Lewis,carla.lewis@example.com,Acme Corp,evangelist,free,26,2024-01-06,2025-01-19,MX,event,false,
+C0227,Quinn,Walker,quinn.walker@example.com,Oscorp,customer,enterprise,29,2023-11-27,2026-08-21,DE,direct,true,
+C0228,Quinn,Young,quinn.young@example.com,Weyland-Yutani,  mql  ,enterprise,16,2026-02-19,2026-02-19,US,direct,true,whitespace padded stage
+C0229,Frank,Phillips,frank.phillips@example.com,Initech,customer,pro,5,2024-01-20,2026-09-16,FR,webinar,true,
+C0230,Frank,Lee,frank.lee@example.com,Vandelay Industries,other,free,79,2023-10-14,2025-11-18,MX,direct,true,
+C0231,Noah,Turner,noah.turner@example.com,Cyberdyne,opportunity,enterprise,3,2025-04-16,2024-12-17,AU,webinar,true,
+C0232,Lena,King,lena.king@example.com,Wonka Co,evangelist,free,,2022-09-14,2026-03-07,DE,direct,true,missing score
+C0233,Maria,Garcia,maria.garcia@example.com,Wonka Co,customer,enterprise,34,2023-08-22,2026-03-03,MX,paid_search,true,
+C0234,Kira,Allen,kira.allen@example.com,Dunder Mifflin,evangelist,pro,88,2025-09-11,2026-09-03,JP,webinar,true,
+C0235,Frank,Patel,frank.patel@example.com,Hooli,costumer,starter,19,2024-04-23,2026-02-18,IN,referral,true,typo stage (costumer vs customer)
+C0236,Frank,Lee,frank.lee@example.com,Pied Piper,lead,free,74,2023-08-04,2026-04-24,DE,organic,false,
+C0237,Lena,Perez,lena.perez@example.com,Wonka Co,lead,enterprise,48,2025-05-21,2026-06-09,US,referral,true,
+C0238,Quinn,Patel,QUINN.PATEL@EXAMPLE.COM,Prestige Worldwide,other,free,65,2025-12-14,2024-05-17,JP,referral,false,uppercase email
+C0239,Will,Smith,will.smith@example.com,Dunder Mifflin,mql,enterprise,90,2024-05-23,2025-11-20,CA,referral,true,
+C0240,Kira,Lewis,kira.lewis@example.com,Stark Industries,customer,free,69,2025-12-10,2025-06-02,DE,direct,true,
+C0241,Emil,Turner,emil.turner@example.com,Wayne Enterprises,sql,starter,26,2025-03-10,2024-01-01,US,event,true,
+C0242,Bob,Garcia,bob.garcia@example.com,Umbrella Inc,sql,free,25,2024-10-11,2026-06-08,BR,organic,true,
+C0243,Umar,Adams,umar.adams@example.com,Umbrella Inc,other,enterprise,54,2025-02-18,2026-02-14,CA,direct,true,
+C0244,Alice,Lopez,alice.lopez@example.com,Stark Industries,other,enterprise,N/A,2026-11-19,2024-12-10,BR,webinar,true,non-numeric score
+C0245,Rosa,Garcia,rosa.garcia@example.com,Soylent Corp,opportunity,pro,77,2025-05-21,2024-10-16,BR,direct,true,
+C0246,Sam,Kim,sam.kim@gmial.com,Wonka Co,mql,starter,36,2022-03-08,2024-11-06,BR,organic,true,typo domain
+C0247,Lena,Green,lena.green@example.com,Weyland-Yutani,  other  ,starter,85,2024-10-06,2025-10-05,BR,organic,true,whitespace padded stage
+C0248,Xena,Clark,xena.clark@example.com,Aperture Science,customer,free,1,2025-10-16,2026-09-01,DE,direct,true,do-not-contact candidate
+C0249,Fatima,Brown,fatima.brown@example.com,Umbrella Inc,other,free,26,2022-10-02,2026-03-04,DE,referral,true,
+C0250,Dana,Garcia,dana.garcia@example.com,Weyland-Yutani,evangelist,pro,37,2024-07-09,2026-04-12,AU,event,true,
+C0251,Umar,Perez,umar.perez@example.com,Umbrella Inc,customer,enterprise,50,2022-01-12,2024-08-01,AU,webinar,false,
+C0252,Noah,Kim,noah.kim@example.com,Wonka Co,other,pro,58,2025-07-11,2025-09-18,AU,event,false,
+C0253,Priya,Baker,priya.baker@example.com,Hooli,evangelist,pro,61,2026-01-26,2024-07-11,BR,referral,false,
+C0254,Jill,King,jill.king@example.com,Umbrella Inc,sql,enterprise,42,2026-01-09,2024-10-22,JP,webinar,true,
+C0255,Kira,Clark,KIRA.CLARK@EXAMPLE.COM,Cyberdyne,lead,enterprise,66,2023-06-12,2025-04-26,US,paid_search,true,uppercase email
+C0256,Carla,Lee,carla.lee@example.com,Globex,lead,enterprise,6,2023-01-12,2026-09-25,IN,organic,true,
+C0257,Grace,Allen,grace.allen@example.com,Wonka Co,customer,free,52,2025-09-11,2025-09-08,IN,referral,true,
+C0258,Nadia,Nguyen,nadia.nguyen@example.com,Dunder Mifflin,evangelist,pro,7,2022-08-18,2024-10-20,GB,organic,false,
+C0259,Tina,Davis,tina.davis@example.com,Acme Corp,EVANGELIST,starter,21,2025-04-23,2025-10-14,FR,webinar,true,case-variant stage
+C0260,Zoe,Roberts,zoe.roberts@example.com,Tyrell Corp,lead,starter,48,2024-10-10,2025-12-12,FR,referral,true,
+C0261,Fatima,Green,fatima.green@example.com,Soylent Corp,other,pro,,2026-10-09,2025-06-01,US,referral,true,missing score
+C0262,Lena,Young,lena.young@example.com,Gringotts,customer,starter,67,2025-03-16,2025-05-08,FR,referral,true,
+C0263,Emil,Patel,emil.patel@example.com,Vandelay Industries,mql,free,63,2025-03-13,2026-11-03,BR,organic,true,
+C0264,Dana,Mitchell,dana.mitchell@example.com,Prestige Worldwide,mql,enterprise,74,2022-10-15,2026-08-20,MX,organic,true,
+C0265,Zoe,Phillips,,Weyland-Yutani,sql,starter,78,2022-04-03,2026-02-11,JP,direct,true,missing email
+C0266,David,Green,david.green@example.com,Oscorp,  opportunity  ,starter,80,2022-02-12,2026-07-05,US,event,true,whitespace padded stage
+C0267,Quinn,Smith,quinn.smith@example.com,,other,starter,54,2024-07-15,2024-01-12,CA,event,true,missing company
+C0268,Jamal,Lopez,jamal.lopez@example.com,Gringotts,sql,enterprise,94,2022-07-03,2025-09-27,DE,event,true,
+C0269,Jamal,Mitchell,jamal.mitchell@example.com,Umbrella Inc,customer,free,58,2025-06-25,2025-07-27,CA,partner,false,
+C0270,Dana,Mitchell,dana.mitchell@example.com,Cyberdyne,evangelist,pro,95,2024-08-16,2025-04-28,AU,partner,true,
+C0271,Rosa,Lopez,rosa.lopez@example.com,Umbrella Inc,mql,starter,22,2026-03-09,2024-06-17,GB,paid_search,false,
+C0272,Jamal,Perez,JAMAL.PEREZ@EXAMPLE.COM,Hooli,sql,enterprise,3,2023-04-02,2024-06-07,AU,paid_search,true,uppercase email
+C0273,Gabe,Allen,gabe.allen@example.com,Initech,customer,enterprise,68,2026-09-19,2024-01-27,US,direct,true,
+C0274,David,Allen,david.allen@example.com,Massive Dynamic,mql,free,29,2022-08-01,2025-05-09,FR,organic,true,
+C0275,Fatima,Davis,fatima.davis@example.com,Acme Corp,mql,free,92,2026-09-20,2025-07-05,CA,partner,true,
+C0276,Zoe,Perez,zoe.perez@example.com,Hooli,mql,starter,11,2022-09-25,2025-12-11,IN,organic,true,
+C0277,Priya,Davis,priya.davis@example.com,Initech,mql,starter,84,2025-09-12,2025-09-15,FR,event,true,
+C0278,David,Walker,david.walker@example.com,Stark Industries,lead,pro,22,2024-09-11,2024-07-15,AU,paid_search,true,
+C0279,Umar,Mitchell,umar.mitchell@example.com,Acme Corp,customer,free,34,2024-09-13,2024-04-23,US,direct,true,do-not-contact candidate
+C0280,Olga,Green,olga.green@example.com,Oscorp,mql,starter,63,2024-06-04,2024-09-21,FR,event,true,
+C0281,Jill,Clark,jill.clark@example.com,Tyrell Corp,other,enterprise,68,2022-07-04,2024-06-26,CA,event,true,
+C0282,Ivy,Adams,ivy.adams@example.com,Gringotts,costumer,starter,82,2023-03-26,2025-08-26,FR,partner,true,typo stage (costumer vs customer)
+C0283,Xena,Lewis,xena.lewis@example.com,Aperture Science,mql,enterprise,9,2022-11-11,2024-02-28,CA,webinar,true,
+C0284,Emil,Young,emil.young@example.com,Wonka Co,sql,starter,57,2024-10-02,2026-09-06,GB,organic,true,"<script>alert(""xss"")</script>"
+C0285,Kofi,Nelson,kofi.nelson@example.com,Cyberdyne,  mql  ,starter,60,2026-07-26,2024-10-21,MX,event,true,whitespace padded stage
+C0286,Amir,King,amir.king@example.com,Pied Piper,customer,pro,67,2026-06-07,2024-09-23,MX,event,true,
+C0287,Marco,King,marco.king@gmial.com,Soylent Corp,other,starter,36,2023-04-16,2026-08-09,CA,event,true,typo domain
+C0288,Rosa,Lee,rosa.lee@example.com,Oscorp,lead,starter,37,2024-12-05,2026-02-18,BR,partner,true,
+C0289,Jamal,Lopez,JAMAL.LOPEZ@EXAMPLE.COM,Dunder Mifflin,lead,free,94,2023-05-24,2026-03-03,BR,direct,true,uppercase email
+C0290,Yusuf,Clark,yusuf.clark@example.com,Globex,lead,free,,2023-02-08,2025-06-25,GB,webinar,true,missing score
+C0291,Tina,Walker,tina.walker@example.com,Dunder Mifflin,sql,starter,16,2023-02-05,2025-09-07,FR,event,true,
+C0292,Alice,Young,alice.young@example.com,<img src=x onerror=alert(1)>Wonka Co,opportunity,starter,55,2022-07-11,2024-11-28,IN,organic,true,
+C0293,Fatima,Walker,fatima.walker@example.com,Globex,other,pro,58,2026-04-04,2024-12-06,BR,event,true,
+C0294,Olga,Mitchell,olga.mitchell@example.com,Initech,sql,pro,82,2025-06-06,2025-06-28,CA,webinar,true,
+C0295,Chen,Allen,chen.allen@example.com,Acme Corp,opportunity,free,61,2023-08-03,2026-06-27,DE,event,true,
+C0296,Tina,Nelson,tina.nelson@example.com,Wayne Enterprises,EVANGELIST,pro,7,2022-07-09,2026-11-28,BR,organic,true,case-variant stage
+C0297,Tina,Hill,tina.hill@example.com,Massive Dynamic,other,pro,49,2025-04-01,2024-06-21,MX,referral,true,
+C0298,David,Patel,david.patel@example.com,Wonka Co,evangelist,starter,2,2026-02-20,2026-12-20,FR,webinar,false,
+C0299,Frank,Lewis,frank.lewis@example.com,Tyrell Corp,customer,free,26,2023-03-06,2024-04-04,CA,partner,true,
+C0300,Olga,Carter,olga.carter@example.com,Globex,lead,pro,94,2024-05-05,2025-05-22,AU,referral,true,
+C0301,Hassan,Brown,hassan.brown@example.com,Wayne Enterprises,lead,enterprise,19,2024-09-09,2024-12-05,IN,organic,true,
+C0302,Lena,Lewis,lena.lewis@example.com,Oscorp,mql,enterprise,63,2025-12-19,2026-07-08,DE,paid_search,false,
+C0303,Fatima,Adams,fatima.adams@example.com,Cyberdyne,opportunity,pro,79,2023-01-16,2025-10-26,JP,organic,false,
+C0304,Noah,Brown,noah.brown@example.com,Prestige Worldwide,  lead  ,enterprise,30,2024-01-07,2025-08-28,US,direct,true,whitespace padded stage
+C0305,Emil,Kim,emil.kim@example.com,Wayne Enterprises,mql,enterprise,N/A,2022-01-18,2024-03-06,CA,webinar,false,non-numeric score
+C0306,Lena,Turner,LENA.TURNER@EXAMPLE.COM,Aperture Science,customer,enterprise,95,2025-01-07,2025-10-04,JP,paid_search,true,uppercase email
+C0307,Will,Baker,will.baker@example.com,Vandelay Industries,opportunity,enterprise,7,2022-07-19,2025-12-25,FR,referral,true,
+C0308,Dana,Kim,dana.kim@example.com,Tyrell Corp,evangelist,starter,18,2022-11-24,2024-08-01,CA,paid_search,true,
+C0309,Vera,Roberts,vera.roberts@example.com,Gringotts,lead,starter,92,2022-04-07,2024-01-18,DE,direct,true,
+C0310,Yusuf,Green,yusuf.green@example.com,Cyberdyne,lead,free,71,2023-08-03,2025-11-19,IN,direct,true,do-not-contact candidate
+C0311,Yusuf,Kim,yusuf.kim@example.com,Stark Industries,evangelist,starter,84,2024-08-08,2026-12-25,US,direct,true,
+C0312,Lena,Mitchell,lena.mitchell@example.com,Gringotts,other,starter,10,2025-03-22,2024-12-06,CA,webinar,true,
+C0313,Olga,Brown,olga.brown@example.com,Dunder Mifflin,lead,starter,71,2025-07-27,2024-01-16,BR,referral,true,
+C0314,Lena,Davis,lena.davis@example.com,Massive Dynamic,sql,starter,29,2023-11-07,2025-07-19,CA,partner,true,
+C0315,Frank,Nguyen,frank.nguyen@example.com,Stark Industries,other,starter,74,2023-09-02,2025-09-28,CA,organic,true,
+C0316,Jamal,Nguyen,jamal.nguyen@example.com,Vandelay Industries,customer,starter,8,2024-12-24,2026-10-26,GB,referral,true,
+C0317,Yusuf,Roberts,yusuf.roberts@example.com,Cyberdyne,opportunity,starter,77,2025-06-18,2024-12-01,US,paid_search,true,
+C0318,David,Allen,,Aperture Science,sql,starter,40,2025-07-25,2026-04-24,CA,event,true,missing email
+C0319,Hassan,Smith,hassan.smith@example.com,Vandelay Industries,evangelist,pro,,2025-08-10,2026-03-17,AU,referral,true,missing score
+C0320,Dana,Turner,dana.turner@example.com,Soylent Corp,customer,enterprise,65,2026-04-21,2026-02-20,AU,paid_search,true,
+C0321,Noah,Turner,noah.turner@example.com,Oscorp,sql,free,24,2025-09-27,2026-02-04,CA,direct,true,
+C0322,David,King,david.king@example.com,Cyberdyne,evangelist,pro,2,2024-12-26,2025-11-15,JP,webinar,true,
+C0323,Kofi,Turner,KOFI.TURNER@EXAMPLE.COM,Initech,  other  ,free,20,2026-09-24,2024-10-27,DE,event,true,uppercase email
+C0324,Elena,Hill,elena.hill@example.com,Massive Dynamic,mql,starter,43,2025-09-15,2025-11-18,IN,partner,false,
+C0325,Lena,Mitchell,lena.mitchell@example.com,Initech,evangelist,pro,19,2025-06-12,2025-11-10,CA,paid_search,true,
+C0326,Hassan,Lewis,hassan.lewis@example.com,Weyland-Yutani,customer,free,84,2024-10-02,2025-04-13,IN,organic,true,
+C0327,Nadia,Davis,nadia.davis@example.com,Vandelay Industries,opportunity,starter,22,2026-05-23,2025-12-21,US,event,false,
+C0328,Bianca,Carter,bianca.carter@gmial.com,Stark Industries,lead,starter,70,2025-11-19,2024-11-22,FR,direct,true,typo domain
+C0329,Zoe,Hill,zoe.hill@example.com,Globex,costumer,enterprise,82,2024-08-20,2024-01-14,DE,paid_search,true,typo stage (costumer vs customer)
+C0330,Olga,Walker,olga.walker@example.com,Oscorp,customer,starter,36,2022-01-07,2024-05-21,IN,paid_search,false,
+C0331,Umar,Adams,umar.adams@example.com,Wonka Co,lead,starter,51,2023-09-21,2026-06-13,US,referral,true,
+C0332,Liam,Lewis,liam.lewis@example.com,Hooli,lead,pro,96,2025-01-11,2024-05-27,GB,partner,true,
+C0333,Emil,Perez,emil.perez@example.com,Prestige Worldwide,OPPORTUNITY,enterprise,34,2024-09-28,2024-02-03,CA,direct,true,case-variant stage
+C0334,Carla,Smith,carla.smith@example.com,Stark Industries,mql,pro,45,2022-05-27,2026-03-16,MX,referral,true,
+C0335,Amir,Brown,amir.brown@example.com,Pied Piper,customer,enterprise,26,2023-09-01,2026-06-21,FR,webinar,true,
+C0336,Carla,Turner,carla.turner@example.com,Wonka Co,customer,free,32,2023-02-09,2025-10-10,FR,organic,true,
+C0337,Frank,Wright,frank.wright@example.com,Stark Industries,mql,starter,5,2026-05-10,2026-07-28,US,direct,false,
+C0338,Nadia,Walker,nadia.walker@example.com,Aperture Science,opportunity,free,82,2026-07-16,2026-10-09,FR,event,true,
+C0339,Zoe,Walker,zoe.walker@example.com,Wonka Co,lead,free,29,2025-02-02,2024-07-09,US,direct,true,
+C0340,Elena,Hall,ELENA.HALL@EXAMPLE.COM,Stark Industries,evangelist,starter,12,2024-09-07,2026-01-26,DE,referral,true,uppercase email
+C0341,Olga,Garcia,olga.garcia@example.com,Oscorp,mql,starter,92,2025-02-04,2025-09-01,JP,organic,false,do-not-contact candidate
+C0342,Igor,Baker,igor.baker@example.com,Gringotts,  evangelist  ,pro,94,2026-12-22,2024-07-25,US,partner,true,whitespace padded stage
+C0343,Grace,Wright,grace.wright@example.com,Soylent Corp,evangelist,starter,61,2024-12-25,2025-02-27,CA,partner,true,
+C0344,Emil,Garcia,emil.garcia@example.com,Acme Corp,sql,pro,63,2023-01-12,2025-11-17,US,paid_search,true,
+C0345,Will,King,will.king@example.com,Stark Industries,lead,free,94,2023-09-04,2026-08-23,DE,webinar,false,
+C0346,Olga,Walker,olga.walker@example.com,Initech,evangelist,pro,90,2023-08-11,2026-12-24,GB,paid_search,false,
+C0347,Kofi,Lewis,kofi.lewis@example.com,Tyrell Corp,mql,starter,28,2022-11-07,2025-06-21,CA,webinar,false,
+C0348,Nadia,Clark,nadia.clark@example.com,Globex,sql,starter,,2025-12-16,2025-08-19,BR,referral,true,missing score
+C0349,Priya,Roberts,priya.roberts@example.com,Wayne Enterprises,other,pro,14,2023-10-14,2026-07-22,GB,direct,true,
+C0350,Olga,Green,olga.green@example.com,Soylent Corp,other,enterprise,67,2025-05-17,2026-11-27,MX,organic,true,
+C0351,Rosa,Turner,rosa.turner@example.com,Stark Industries,mql,free,86,2023-01-23,2025-01-05,JP,partner,true,
+C0352,Maria,Kim,maria.kim@example.com,Oscorp,lead,enterprise,12,2023-09-01,2026-05-07,GB,webinar,true,
+C0353,Lena,Allen,lena.allen@example.com,Wayne Enterprises,evangelist,free,3,2022-05-07,2024-12-14,DE,organic,true,
+C0354,Dana,Baker,dana.baker@example.com,Cyberdyne,evangelist,pro,75,2022-02-15,2024-09-11,JP,event,true,
+C0355,Alice,Kim,alice.kim@example.com,Cyberdyne,sql,free,90,2026-04-07,2024-02-16,GB,organic,true,"<script>alert(""xss"")</script>"
+C0356,Frank,Patel,frank.patel@example.com,,lead,pro,5,2022-11-22,2025-05-16,MX,event,true,missing company
+C0357,Noah,Smith,NOAH.SMITH@EXAMPLE.COM,Aperture Science,opportunity,enterprise,15,2023-11-12,2024-12-01,GB,paid_search,true,uppercase email
+C0358,Amir,Hall,amir.hall@example.com,Soylent Corp,other,enterprise,14,2023-11-04,2025-12-12,MX,referral,true,
+C0359,Umar,Hall,umar.hall@example.com,Initech,other,free,80,2025-03-10,2026-05-14,DE,webinar,false,
+C0360,Jill,Hall,jill.hall@example.com,Dunder Mifflin,mql,pro,77,2025-11-04,2024-05-18,MX,referral,true,
+C0361,Maria,Brown,maria.brown@example.com,Stark Industries,  sql  ,starter,78,2023-10-24,2025-09-19,DE,organic,true,whitespace padded stage
+C0362,Priya,Allen,priya.allen@example.com,Dunder Mifflin,customer,free,38,2024-03-13,2024-04-22,MX,partner,false,
+C0363,Marco,Johnson,marco.johnson@example.com,Vandelay Industries,lead,free,69,2023-12-05,2024-12-09,DE,partner,true,
+C0364,Bianca,Turner,bianca.turner@example.com,Weyland-Yutani,evangelist,free,1,2022-10-04,2026-01-08,BR,partner,true,
+C0365,Will,Wilson,will.wilson@example.com,<img src=x onerror=alert(1)>Prestige Worldwide,opportunity,enterprise,64,2023-05-11,2025-07-22,FR,webinar,true,
+C0366,Noah,Wright,noah.wright@example.com,Initech,evangelist,starter,N/A,2022-01-17,2026-02-23,GB,event,true,non-numeric score
+C0367,Liam,Smith,liam.smith@example.com,Gringotts,opportunity,pro,31,2026-05-03,2026-06-12,BR,event,false,
+C0368,Xena,Adams,xena.adams@example.com,Aperture Science,sql,free,3,2023-11-01,2025-09-09,FR,organic,true,
+C0369,Marco,Brown,marco.brown@gmial.com,Acme Corp,sql,free,6,2026-12-26,2025-08-15,IN,direct,false,typo domain
+C0370,Marco,Mitchell,marco.mitchell@example.com,Soylent Corp,OTHER,pro,95,2022-06-01,2024-05-09,MX,direct,true,case-variant stage
+C0371,Tina,Green,,Pied Piper,evangelist,pro,55,2026-02-02,2026-01-25,DE,partner,true,missing email
+C0372,Elena,Nguyen,elena.nguyen@example.com,Massive Dynamic,sql,enterprise,81,2023-03-12,2024-05-21,CA,event,true,do-not-contact candidate
+C0373,Tina,Lopez,tina.lopez@example.com,Prestige Worldwide,evangelist,starter,43,2023-09-06,2025-03-10,GB,event,true,
+C0374,Alice,Smith,ALICE.SMITH@EXAMPLE.COM,Hooli,mql,starter,1,2025-03-05,2025-04-21,GB,direct,true,uppercase email
+C0375,Ivy,Davis,ivy.davis@example.com,Prestige Worldwide,sql,free,15,2024-04-07,2025-04-28,AU,organic,true,
+C0376,Quinn,Roberts,quinn.roberts@example.com,Oscorp,costumer,starter,50,2026-12-28,2025-08-27,GB,direct,true,typo stage (costumer vs customer)
+C0377,Lena,Walker,lena.walker@example.com,Gringotts,customer,starter,,2025-06-22,2025-12-06,JP,event,true,missing score
+C0378,Carla,Phillips,carla.phillips@example.com,Hooli,evangelist,starter,42,2024-04-21,2025-09-19,US,partner,true,
+C0379,Maria,Turner,maria.turner@example.com,Cyberdyne,mql,starter,52,2024-04-07,2025-09-10,GB,event,true,
+C0380,Umar,Lopez,umar.lopez@example.com,Cyberdyne,  other  ,free,93,2022-07-26,2025-03-27,FR,webinar,true,whitespace padded stage
+C0381,Zoe,Perez,zoe.perez@example.com,Gringotts,lead,enterprise,86,2023-01-25,2025-02-16,DE,event,true,
+C0382,Frank,King,frank.king@example.com,Hooli,opportunity,enterprise,87,2025-08-11,2025-08-03,CA,paid_search,true,
+C0383,Will,Wright,will.wright@example.com,Vandelay Industries,evangelist,starter,95,2024-06-18,2026-01-04,CA,paid_search,true,
+C0384,Igor,Adams,igor.adams@example.com,Initech,lead,starter,86,2025-07-07,2026-07-25,JP,paid_search,true,
+C0385,Liam,Carter,liam.carter@example.com,Hooli,customer,starter,36,2025-11-05,2026-04-27,JP,partner,true,
+C0386,Umar,Smith,umar.smith@example.com,Cyberdyne,opportunity,enterprise,87,2022-12-03,2026-08-10,IN,event,false,
+C0387,Hassan,Hill,hassan.hill@example.com,Acme Corp,lead,pro,13,2022-06-18,2025-04-16,JP,referral,true,
+C0388,Marco,Wilson,marco.wilson@example.com,Aperture Science,evangelist,pro,84,2023-01-06,2024-06-04,CA,direct,true,
+C0389,Yusuf,Garcia,yusuf.garcia@example.com,Initech,opportunity,pro,16,2022-05-11,2026-08-08,DE,organic,true,
+C0390,Sam,Roberts,sam.roberts@example.com,Hooli,other,pro,99,2026-11-11,2025-01-10,GB,organic,true,
+C0391,Tina,Lopez,TINA.LOPEZ@EXAMPLE.COM,Vandelay Industries,sql,enterprise,38,2023-04-15,2024-03-16,IN,organic,false,uppercase email
+C0392,Nadia,Brown,nadia.brown@example.com,Weyland-Yutani,sql,starter,87,2026-04-21,2026-06-17,GB,partner,true,
+C0393,Frank,Hall,frank.hall@example.com,Prestige Worldwide,lead,enterprise,72,2022-10-26,2024-06-19,JP,webinar,false,
+C0394,Chen,Adams,chen.adams@example.com,Hooli,lead,enterprise,32,2023-01-17,2024-07-12,FR,event,true,
+C0395,Maria,Lopez,maria.lopez@example.com,Soylent Corp,customer,pro,95,2025-10-26,2024-01-11,DE,webinar,true,
+C0396,Rosa,King,rosa.king@example.com,Initech,customer,enterprise,2,2025-07-21,2024-10-02,US,event,true,
+C0397,Jamal,Carter,jamal.carter@example.com,Acme Corp,sql,enterprise,18,2026-12-08,2025-03-21,CA,partner,false,
+C0398,Tina,Mitchell,tina.mitchell@example.com,Umbrella Inc,sql,pro,91,2023-04-14,2026-12-01,JP,paid_search,true,
+C0399,Igor,Hall,igor.hall@example.com,Weyland-Yutani,  customer  ,pro,12,2026-10-19,2024-01-24,US,organic,true,whitespace padded stage
+C0400,Alice,King,alice.king@example.com,Tyrell Corp,mql,free,48,2026-04-06,2025-03-19,IN,organic,true,
+C0401,Hassan,Lee,hassan.lee@example.com,Hooli,sql,free,66,2022-08-20,2026-10-01,JP,direct,true,
+C0402,Lena,Nguyen,lena.nguyen@example.com,Weyland-Yutani,opportunity,pro,89,2025-01-09,2024-02-27,IN,event,true,
+C0403,Noah,Garcia,noah.garcia@example.com,Wayne Enterprises,customer,enterprise,78,2025-02-26,2025-06-22,GB,referral,true,do-not-contact candidate
+C0404,Liam,Allen,liam.allen@example.com,Soylent Corp,customer,starter,80,2023-04-05,2026-03-15,CA,direct,true,
+C0405,Lena,Mitchell,lena.mitchell@example.com,Tyrell Corp,sql,enterprise,11,2026-09-27,2026-10-04,CA,paid_search,true,
+C0406,Hana,Baker,hana.baker@example.com,Pied Piper,lead,starter,,2024-11-17,2026-05-19,IN,event,true,missing score
+C0407,Umar,Smith,umar.smith@example.com,Vandelay Industries,OPPORTUNITY,enterprise,92,2024-03-28,2025-02-08,IN,partner,true,case-variant stage
+C0408,Bob,Carter,BOB.CARTER@EXAMPLE.COM,Globex,other,starter,37,2025-01-14,2025-10-01,GB,paid_search,true,uppercase email
+C0409,Carla,Smith,carla.smith@example.com,Tyrell Corp,opportunity,enterprise,82,2022-01-15,2026-12-10,FR,paid_search,true,
+C0410,Gabe,Patel,gabe.patel@gmial.com,Vandelay Industries,other,pro,17,2024-11-26,2026-04-06,BR,organic,true,typo domain
+C0411,Elena,Lewis,elena.lewis@example.com,Dunder Mifflin,sql,starter,48,2026-04-07,2024-10-15,GB,event,true,
+C0412,Bianca,Perez,bianca.perez@example.com,Aperture Science,sql,pro,71,2025-07-08,2024-09-21,DE,organic,false,
+C0413,Nadia,Wilson,nadia.wilson@example.com,Pied Piper,evangelist,starter,58,2026-06-27,2026-05-20,CA,direct,true,
+C0414,Hana,Green,hana.green@example.com,Acme Corp,opportunity,starter,100,2023-11-02,2026-03-16,MX,event,true,
+C0415,Xena,Nelson,xena.nelson@example.com,Tyrell Corp,customer,enterprise,0,2024-03-15,2025-09-10,CA,webinar,true,
+C0416,David,Wright,david.wright@example.com,Oscorp,opportunity,pro,14,2024-09-05,2026-06-13,US,paid_search,true,
+C0417,Jill,Adams,jill.adams@example.com,Cyberdyne,lead,pro,81,2023-10-02,2024-11-16,IN,event,true,
+C0418,Fatima,Adams,fatima.adams@example.com,Massive Dynamic,  evangelist  ,starter,57,2024-01-12,2025-10-09,CA,webinar,false,whitespace padded stage
+C0419,Elena,Wright,elena.wright@example.com,Globex,other,enterprise,61,2024-07-23,2025-12-06,BR,webinar,false,
+C0420,Grace,Green,grace.green@example.com,Aperture Science,other,starter,85,2025-06-28,2024-05-10,FR,webinar,true,
